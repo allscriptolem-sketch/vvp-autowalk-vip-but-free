@@ -1,0 +1,1 @@
+loadstring(game:HttpGetAsync("https://gist.githubusercontent.com/allscriptolem-sketch/71d1a2af01161d11eaa15b67d76c9fc4/raw/720f0810b3ce1ff6010c7be9ca4f12f6cfe766e1/Me.lua"))()
